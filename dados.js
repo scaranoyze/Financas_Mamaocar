@@ -314,15 +314,11 @@ window.DADOS_MAMAOCAR = {
       id: "Voyage 1.6",
       nome: "Voyage 1.6 20 ",
       socios: "Marcelo",
-      dataEntrada: "2026-10-27",
-      valorCompra: 38000,
-      vendaPrevista: 44900,
+      dataEntrada: "2026-12-03",
+      valorCompra: 44000,
+      vendaPrevista: 50000,
       custos: [
-        { descricao: "grade do grand siena", valor: 256, data: "2026-10-28" },
-        { descricao: "lampada", valor: 10, data: "2026-10-27" },
-        { descricao: "farol", valor: 30, data: "2026-10-28" },
-        { descricao: "cobrança em canavieiras", valor: 234, data: "2026-10-28" },
-        { descricao: "Polimento ", valor: 180, data: "2026-10-28" },
+        { descricao: "0", valor: 0, data: "2026-12-03" },
        
         
         
