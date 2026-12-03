@@ -225,6 +225,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "Pneus", valor: 540, data: "2026-11-23" },
         { descricao: "retorno toro branca luziana", valor: 770, data: "2026-11-23" },
         { descricao: "pintura (tom)", valor: 1000, data: "2026-11-23" },
+        { descricao: "manutenção roquinho", valor: 1040, data: "2026-12-03" },
       ],
     },
     {
