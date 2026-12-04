@@ -349,7 +349,9 @@ window.DADOS_MAMAOCAR = {
         { descricao: " Pintura Adson roda", valor: 300, data: "2026-11-24" },
         { descricao: " Pintura Adson", valor: 1000, data: "2026-11-24" },
         { descricao: " Tela da frente do parachoque", valor: 63, data: "2026-11-26" },
-        { descricao: " polimento", valor: 200, data: "2026-12-03" }, 
+        { descricao: " polimento", valor: 200, data: "2026-12-03" },
+        { descricao: "lavagem (cabeleira)", valor: 150, data: "2026-12-04" }, 
+        { descricao: "pelicula", valor: 220, data: "2026-12-04" },
         
        
         
