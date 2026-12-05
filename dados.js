@@ -331,7 +331,7 @@ window.DADOS_MAMAOCAR = {
       socios: "Marcelo",
       dataEntrada: "2026-11-04",
       valorCompra: 57500,
-      vendaPrevista: 72900,
+      vendaPrevista: 71500,
       custos: [
         { descricao: "caixa parado ", valor: 1000, data: "2026-11-04" },
         { descricao: "juros do nubank ", valor: 400, data: "2026-11-05" },
@@ -353,6 +353,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "lavagem (cabeleira)", valor: 150, data: "2026-12-04" }, 
         { descricao: "pelicula", valor: 220, data: "2026-12-04" },
         { descricao: "bateria Luciano", valor: 1000, data: "2026-12-04" },
+        { descricao: "GASOLINA ", valor: 150, data: "2026-12-04" },
         
        
         
