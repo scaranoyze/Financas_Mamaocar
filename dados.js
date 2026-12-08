@@ -355,7 +355,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "pelicula", valor: 220, data: "2026-12-04" },
         { descricao: "bateria Luciano", valor: 1000, data: "2026-12-04" },
         { descricao: "GASOLINA ", valor: 150, data: "2026-12-04" },
-        
+        { descricao: "ATPV ", valor: 102, data: "2026-12-08" },
        
         
         
