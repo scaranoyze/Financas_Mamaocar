@@ -188,6 +188,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "limpeza (cabeleleira", valor: 170, data: "2026-11-24" },
         { descricao: "polimento (risadinha) ", valor: 200, data: "2026-11-24" },
         { descricao: "bateria ", valor: 330, data: "2026-11-24" },
+        { descricao: "gasolina ", valor: 50, data: "2026-11-24" },
 
       ],
     },{
