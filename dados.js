@@ -182,7 +182,7 @@ window.DADOS_MAMAOCAR = {
       socios: "Marcelo",
       dataEntrada: "2026-11-16",
       valorCompra: 22000,
-      vendaPrevista: 28000,
+      vendaPrevista: 27000,
       custos: [
         { descricao: "Spray ", valor: 30, data: "2026-11-24" },
         { descricao: "limpeza (cabeleleira", valor: 170, data: "2026-11-24" },
