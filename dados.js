@@ -276,6 +276,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "para-barro", valor: 60, data: "2026-11-04" },
         { descricao: "mão de obra para-barro", valor: 150, data: "2026-11-04" },
         { descricao: "GASOLINA 11/11/2026", valor: 50, data: "2026-11-11" },
+        { descricao: "lampada jeep limit 2018 (jorge som)", valor: 15, data: "2026-12-09" },
         
       ],
     },
