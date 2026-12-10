@@ -227,6 +227,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "retorno toro branca luziana", valor: 770, data: "2026-11-23" },
         { descricao: "pintura (tom)", valor: 1000, data: "2026-11-23" },
         { descricao: "manutenção roquinho", valor: 1040, data: "2026-12-03" },
+        { descricao: "chapista ", valor: 800, data: "2026-12-10" },
       ],
     },
     {
@@ -277,6 +278,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "mão de obra para-barro", valor: 150, data: "2026-11-04" },
         { descricao: "GASOLINA 11/11/2026", valor: 50, data: "2026-11-11" },
         { descricao: "lampada jeep limit 2018 (jorge som)", valor: 15, data: "2026-12-09" },
+        { descricao: "propaganda dezembro", valor: 500, data: "2026-12-09" },
         
       ],
     },
