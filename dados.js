@@ -329,6 +329,21 @@ window.DADOS_MAMAOCAR = {
         
         
       ],
+    },   {
+      id: "Voyage 1.6",
+      nome: "Renegade 2020 std ",
+      socios: "Marcelo",
+      dataEntrada: "2026-12-03",
+      valorCompra: 0,
+      vendaPrevista: 69000,
+      custos: [
+        { descricao: "rene", valor: 850, data: "2026-12-21" },
+        { descricao: "polimento", valor: 200, data: "2026-12-21" },
+        { descricao: "gasolina", valor: 100, data: "2026-12-21" },
+       
+        
+        
+      ],
     },
         {
       id: "renggde",
