@@ -330,7 +330,8 @@ window.DADOS_MAMAOCAR = {
         
         
       ],
-    },   {
+    },
+    {
       id: "Voyage 1.6",
       nome: "Renegade 2020 std ",
       socios: "Marcelo",
