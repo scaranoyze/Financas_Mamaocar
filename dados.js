@@ -344,7 +344,8 @@ window.DADOS_MAMAOCAR = {
         { descricao: "rene", valor: 850, data: "2026-12-21" },
         { descricao: "polimento", valor: 200, data: "2026-12-21" },
         { descricao: "gasolina", valor: 100, data: "2026-12-21" },
-       
+        { descricao: "radiador", valor: 1600, data: "2026-12-23" },
+      
         
         
       ],
