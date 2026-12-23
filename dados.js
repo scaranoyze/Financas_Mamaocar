@@ -230,6 +230,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "chapista ", valor: 800, data: "2026-12-10" },
         { descricao: "tom pintura do piso + polimento ", valor: 700, data: "2026-12-16" },
         { descricao: "gasolina (gil) ", valor: 50, data: "2026-12-21" },
+        { descricao: "lavagem  ", valor: 200, data: "2026-12-23" },
       ],
     },
     {
