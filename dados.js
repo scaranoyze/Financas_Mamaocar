@@ -345,6 +345,8 @@ window.DADOS_MAMAOCAR = {
         { descricao: "polimento", valor: 200, data: "2026-12-21" },
         { descricao: "gasolina", valor: 100, data: "2026-12-21" },
         { descricao: "radiador", valor: 1600, data: "2026-12-23" },
+        { descricao: "troca de oleo ", valor: 357, data: "2026-12-23" },
+        { descricao: "concerto parachoque", valor: 100, data: "2026-12-23" },
       
         
         
