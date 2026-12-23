@@ -337,7 +337,7 @@ window.DADOS_MAMAOCAR = {
       socios: "Marcelo",
       dataEntrada: "2026-12-03",
       valorCompra: 60000,
-      vendaPrevista: 69000,
+      vendaPrevista: 69900,
       custos: [
         { descricao: "rene", valor: 850, data: "2026-12-21" },
         { descricao: "polimento", valor: 200, data: "2026-12-21" },
