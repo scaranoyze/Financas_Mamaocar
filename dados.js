@@ -231,6 +231,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "tom pintura do piso + polimento ", valor: 700, data: "2026-12-16" },
         { descricao: "gasolina (gil) ", valor: 50, data: "2026-12-21" },
         { descricao: "lavagem  ", valor: 200, data: "2026-12-23" },
+        { descricao: "limpador traseiro ecosport  ", valor: 50, data: "2026-12-23" },
       ],
     },
     {
