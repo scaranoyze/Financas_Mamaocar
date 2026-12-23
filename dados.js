@@ -336,7 +336,7 @@ window.DADOS_MAMAOCAR = {
       nome: "Renegade 2020 std ",
       socios: "Marcelo",
       dataEntrada: "2026-12-03",
-      valorCompra: 0,
+      valorCompra: 60000,
       vendaPrevista: 69000,
       custos: [
         { descricao: "rene", valor: 850, data: "2026-12-21" },
