@@ -347,6 +347,8 @@ window.DADOS_MAMAOCAR = {
         { descricao: "radiador", valor: 1600, data: "2026-12-23" },
         { descricao: "troca de oleo ", valor: 357, data: "2026-12-23" },
         { descricao: "concerto parachoque", valor: 100, data: "2026-12-23" },
+        { descricao: "jorge som", valor: 140, data: "2026-12-23" },
+        { descricao: "higienização (valor dado a emanuel para ele fazer)", valor: 170, data: "2026-12-24" },
       
         
         
