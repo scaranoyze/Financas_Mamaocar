@@ -351,7 +351,7 @@ window.DADOS_MAMAOCAR = {
         { descricao: "higienização (valor dado a emanuel para ele fazer)", valor: 170, data: "2026-12-24" },
         { descricao: "multa renegade", valor: 131,46, data: "2026-12-24" },
         { descricao: "comissao leo", valor: 90, data: "2026-12-24" },
-        { descricao: "higienização (valor dado a emanuel para ele fazer)", valor: 170, data: "2026-12-24" },
+      
       
         
         
