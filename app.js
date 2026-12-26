@@ -174,29 +174,45 @@ function detalhesVeiculo(veiculo) {
     </section>`;
 }
 
-function mostrarVeiculos() {
-  selecionar('#stats').innerHTML = [
-    cartao('Veículos cadastrados', String(dados.veiculos.length).padStart(2, '0'), 'Controle individual por veículo'),
-    cartao('Custos registrados', moeda(somar(dados.veiculos, totalCustos)), 'Serviços e despesas'),
-    cartao('Total investido', moeda(somar(dados.veiculos, totalInvestido)), 'Compra + custos registrados'),
-    cartao('Lucro estimado', moeda(somar(dados.veiculos, lucroPrevisto)), 'Considerando as vendas previstas', true),
-  ].join('');
+const foiVendido = (veiculo) => /^VENDIDO\b/i.test(veiculo.nome);
 
-  const atual = dados.veiculos.find((veiculo) => veiculo.id === veiculoSelecionado) || dados.veiculos[0];
-  veiculoSelecionado = atual?.id;
-  const lista = dados.veiculos.map((veiculo) => `
+function montarBotaoVeiculo(veiculo, atual) {
+  return `
     <button type="button" class="vehicle ${veiculo.id === atual?.id ? 'selected' : ''}"
             data-select="${escapar(veiculo.id)}" aria-pressed="${veiculo.id === atual?.id}">
       <strong>${nomeVeiculoFormatado(veiculo.nome)}</strong>
       <span>${escapar(veiculo.socios)}</span>
       <small>Investido <b>${moeda(totalInvestido(veiculo))}</b></small>
-    </button>`).join('');
+    </button>`;
+}
+
+function mostrarVeiculos() {
+  const disponiveis = dados.veiculos.filter((v) => !foiVendido(v));
+  const vendidos = dados.veiculos.filter((v) => foiVendido(v));
+
+  selecionar('#stats').innerHTML = [
+    cartao('Disponíveis', String(disponiveis.length).padStart(2, '0'), `${vendidos.length} já vendidos`),
+    cartao('Custos registrados', moeda(somar(dados.veiculos, totalCustos)), 'Todos os veículos'),
+    cartao('Total investido', moeda(somar(dados.veiculos, totalInvestido)), 'Compra + custos registrados'),
+    cartao('Lucro estimado', moeda(somar(dados.veiculos, lucroPrevisto)), 'Considerando as vendas previstas', true),
+  ].join('');
+
+  const atual = dados.veiculos.find((veiculo) => veiculo.id === veiculoSelecionado)
+    || disponiveis[0]
+    || vendidos[0];
+  veiculoSelecionado = atual?.id;
+
+  const listaDisponiveis = disponiveis.map((v) => montarBotaoVeiculo(v, atual)).join('');
+  const listaVendidos = vendidos.map((v) => montarBotaoVeiculo(v, atual)).join('');
 
   selecionar('#workspace').innerHTML = `
     <div class="columns">
       <section class="panel">
-        <div class="panelhead"><h2>Seus veículos</h2><span class="count">${dados.veiculos.length}</span></div>
-        <div class="vehicles">${lista || '<p class="empty">Nenhum veículo cadastrado.</p>'}</div>
+        <div class="panelhead"><h2>Disponíveis</h2><span class="count">${disponiveis.length}</span></div>
+        <div class="vehicles">${listaDisponiveis || '<p class="empty">Nenhum veículo disponível.</p>'}</div>
+
+        <div class="panelhead panelhead-divider"><h2>Vendidos</h2><span class="count">${vendidos.length}</span></div>
+        <div class="vehicles">${listaVendidos || '<p class="empty">Nenhum veículo vendido.</p>'}</div>
       </section>
       ${atual ? detalhesVeiculo(atual) : '<section class="panel empty">Nenhum veículo disponível para consulta.</section>'}
     </div>`;
