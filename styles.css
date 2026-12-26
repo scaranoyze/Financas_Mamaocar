@@ -785,3 +785,8 @@ input:focus,select:focus {
   }
 
 }
+
+.panelhead-divider {
+  border-top: 1px solid #edf0f5;
+  margin-top: 6px;
+}
