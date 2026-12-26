@@ -178,7 +178,7 @@ window.DADOS_MAMAOCAR = {
     },
     {
       id: "Uno",
-      nome: "Uno Way 2013",
+      nome: "VENDIDO Uno Way 2013",
       socios: "Marcelo",
       dataEntrada: "2026-11-16",
       valorCompra: 22000,
@@ -265,7 +265,7 @@ window.DADOS_MAMAOCAR = {
     },
     {
       id: "argoprata",
-      nome: "Argo 1.0  Prata",
+      nome: "VENDIDO Argo 1.0  Prata",
       socios: "Marcelo",
       dataEntrada: "2026-10-22",
       valorCompra: 51000,
@@ -321,7 +321,7 @@ window.DADOS_MAMAOCAR = {
     },
     {
       id: "Voyage 1.6",
-      nome: "Voyage 1.6 20 ",
+      nome: "VENDIDO Voyage 1.6 2019 ",
       socios: "Marcelo",
       dataEntrada: "2026-12-03",
       valorCompra: 44000,
@@ -335,7 +335,7 @@ window.DADOS_MAMAOCAR = {
     },
     {
       id: "renegade2020std",
-      nome: "Renegade 2020 std ",
+      nome: "VENDIDO Renegade 2020 std ",
       socios: "Marcelo",
       dataEntrada: "2026-12-03",
       valorCompra: 60000,
@@ -359,7 +359,7 @@ window.DADOS_MAMAOCAR = {
     },
         {
       id: "renggde",
-      nome: "Renegade Limited 2018",
+      nome: "VENDIDO Renegade Limited 2018",
       socios: "Marcelo",
       dataEntrada: "2026-11-04",
       valorCompra: 57500,
